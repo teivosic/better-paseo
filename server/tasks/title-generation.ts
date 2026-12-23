@@ -180,6 +180,7 @@ export function createTitleGenerator(deps: Dependencies) {
           ...(thinkingOptionId ? { thinkingOptionId } : {}),
         },
         title: "Title generator", labels: { [TITLE_HELPER_LABEL]: TITLE_HELPER_PURPOSE },
+        background: true,
       });
       helperId = helper.id;
       stream({ helperId: helper.id });
